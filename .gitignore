@@ -1,0 +1,12 @@
+node_modules
+.pnpm-store
+.turbo
+dist
+build
+coverage
+.env
+.env.*
+!.env.example
+.wrangler
+.dev.vars
+.DS_Store
