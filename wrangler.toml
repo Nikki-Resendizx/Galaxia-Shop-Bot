@@ -13,9 +13,6 @@ migrations_dir = "migrations/d1"
 [[kv_namespaces]]
 binding = "CACHE"
 id = "3eaf7f5044c240e1b17dce8d57752db9"
-[[r2_buckets]]
-binding = "ASSETS"
-bucket_name = "galaxy-shop-assets"
 [[queues.producers]]
 binding = "TASK_QUEUE"
 queue = "galaxy-shop-tasks"
