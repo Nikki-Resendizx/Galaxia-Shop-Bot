@@ -1,0 +1,23 @@
+name = "galaxy-shop-api"
+main = "workers/api/src/index.ts"
+compatibility_date = "2026-12-23"
+compatibility_flags = ["nodejs_compat"]
+[vars]
+APP_ENV = "development"
+TELEGRAM_BOT_USERNAME = "GalaxiaShop_App"
+[[d1_databases]]
+binding = "OPS_DB"
+database_name = "galaxy-shop-ops"
+database_id = "d0b52d35-a087-454f-9bb2-b902b3fdeac6"
+migrations_dir = "migrations/d1"
+[[kv_namespaces]]
+binding = "CACHE"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+[[r2_buckets]]
+binding = "ASSETS"
+bucket_name = "galaxy-shop-assets"
+[[queues.producers]]
+binding = "TASK_QUEUE"
+queue = "galaxy-shop-tasks"
+[observability]
+enabled = true
