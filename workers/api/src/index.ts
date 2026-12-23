@@ -1,0 +1,3 @@
+export interface Env { OPS_DB: D1Database; CACHE: KVNamespace; ASSETS: R2Bucket; TASK_QUEUE: Queue; APP_ENV: string; TELEGRAM_BOT_USERNAME: string; }
+const json = (data: unknown, status = 200) => Response.json(data,{status,headers:{"cache-control":"no-store"}});
+export default { async fetch(request: Request,env: Env): Promise<Response> { const url=new URL(request.url); if(request.method==="GET"&&url.pathname==="/health") return json({ok:true,service:"galaxy-shop-api",environment:env.APP_ENV}); if(url.pathname==="/api/v1"||url.pathname==="/api/v1/") return json({name:"GALAXY SHOP API",version:"v1",status:"scaffold"}); return json({error:"NOT_FOUND"},404); } };
