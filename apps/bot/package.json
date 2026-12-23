@@ -1,0 +1,1 @@
+{"name":"@galaxy/bot","private":true,"version":"0.1.0","type":"module","scripts":{"build":"tsc --noEmit","lint":"tsc --noEmit","typecheck":"tsc --noEmit","test":"node -e \"console.log('No tests configured yet')\""},"devDependencies":{"typescript":"^5.7.2"}}
